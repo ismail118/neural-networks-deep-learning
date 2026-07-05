@@ -1,0 +1,12 @@
+# Requirements untuk Neural Networks & Deep Learning (Modernized)
+# Kompatibel dengan Python 3.10.13
+
+# Core Scientific Computing & Visualization
+numpy==1.26.4
+scipy==1.12.0
+scikit-learn==1.3.2
+matplotlib==3.8.4
+
+# Modern Deep Learning Library (Pengganti Theano)
+torch==2.2.2
+torchvision==0.17.2
